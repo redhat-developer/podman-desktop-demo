@@ -41,7 +41,7 @@ jobs:
 
       - name: Build Frontend Image
         id: build-image
-        uses: redhat-actions/buildah-build@v2
+        uses: redhat-actions/buildah-build@v3
         with:
           image: podify-demo-frontend
           tags: v1 ${{ github.sha }}
