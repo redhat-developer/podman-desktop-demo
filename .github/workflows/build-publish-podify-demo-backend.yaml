@@ -57,7 +57,7 @@ jobs:
           echo "Tagged Image: ${{ steps.build-image.outputs.image-with-tag }}"
 
       - name: Log in to Red Hat Registry
-        uses: redhat-actions/podman-login@v1
+        uses: redhat-actions/podman-login@v2
         with:
           registry: quay.io
           username: ${{ secrets.QUAY_USERNAME }}
