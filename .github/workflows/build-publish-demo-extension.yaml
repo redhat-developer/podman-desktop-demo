@@ -41,7 +41,7 @@ jobs:
 
       - name: Build Extension Image
         id: build-image
-        uses: redhat-actions/buildah-build@v2
+        uses: redhat-actions/buildah-build@v3
         with:
           image: podman-desktop-extension
           tags: latest ${{ github.sha }}
