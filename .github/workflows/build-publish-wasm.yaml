@@ -68,7 +68,7 @@ jobs:
 
       - name: Push To quay.io
         id: push-to-quay
-        uses: redhat-actions/push-to-registry@v2
+        uses: redhat-actions/push-to-registry@v3
         with:
           image: wasm-rust-hello-world
           tags: ${{ steps.build-image.outputs.tags }}
